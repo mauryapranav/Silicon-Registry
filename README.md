@@ -1,84 +1,89 @@
 # Silicon Registry
 
-**Crowdsourced Linux hardware compatibility database**
+Community evidence for Linux compatibility on laptops, desktops and individual components. Reports describe an observed hardware configuration, Linux release, kernel and feature outcomes.
 
-Silicon Registry is a community-driven platform for tracking, reporting, and improving Linux hardware compatibility across laptops, desktops, mini PCs, and individual components. The goal is a reliable, transparent, and up-to-date registry that helps users find the best hardware for their Linux experience.
+The public application is in [frontend](frontend/) (Next.js 16.4.6, React 19.3.1, Node 24). [backend](backend/) holds the Django 6.0.3 and DRF 3.17.0 application, database migrations and internal admin. The backend owns sessions, data and publication. The frontend reads the API and submits authenticated changes through the same origin.
 
-> 🌐 **Live at** [[silicon-registry-production.up.railway.app](https://silicon-registry.up.railway.app)](https://silicon-registry-production.up.railway.app/)
+## Try the populated demo
 
----
+From the repository root with Docker Compose installed, run these commands once to create and seed the demo database.
 
-## ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| **Compatibility Reports** | Tiered boot status — Gold, Silver, Bronze, Broken |
-| **Machine Registry** | Growing database of laptops, desktops, mini PCs |
-| **Hardware Specs** | CPU, GPU, RAM, storage, display, battery per device |
-| **Component Tracking** | Per-component status: Wi-Fi, Audio, GPU, Bluetooth |
-| **Driver Fix Library** | Community workarounds, kernel params, driver guides |
-| **Trust System** | Reputation-based moderation with audit-trailed scoring |
-| **Spec Suggestions** | Crowdsourced spec updates with proof-based verification |
-| **Fuzzy Search** | Typo-tolerant search with "did you mean" suggestions |
-| **HTMX UI** | Fast, partial-reload interface without a JS framework |
-| **REST API** | Read-only JSON API for machines, reports, components, distros |
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Backend | Python 3.12, Django 5, Django REST Framework |
-| Frontend | HTML5, Tailwind CSS (CDN), HTMX, Lucide Icons |
-| Database | MySQL (utf8mb4) |
-| Auth | django-allauth (GitHub OAuth) |
-| Deployment | Railway / PaaS |
-
----
-
-## 🏗️ Architecture
-
-### Data Model
-- **Single unified `Report` model** with nullable FKs across machines, components, and distros — keeps votes/comments centralized and reduces join complexity.
-- **`TrustEvent` audit log** — every trust score change is explicitly recorded; penalties require moderator approval before affecting a user's score.
-- **Generic interactions** — voting and flagging use Django's `ContentTypes` framework, making them work across any future entity.
-
-### Pages & Routing
-```
-/                     → Homepage — hero, stats, top hardware
-/machines/            → Browse all machines with filters
-/machines/<slug>/     → Machine detail — specs, component matrix, reports
-/components/<slug>/   → Component detail — driver info, compatibility arc
-/reports/<id>/        → Report detail — component results, comments, votes
-/search/              → Fuzzy search across machines, components, reports
-/leaderboard/         → Contributors ranked by trust score
-/profile/<username>/  → User profile — stats, reports, fixes
-/mod/                 → Moderator dashboard — pending queue management
-/api/                 → REST API (read-only)
+```powershell
+docker compose -f infra/compose.yaml -f infra/compose.demo.yaml up --wait -d db
+docker compose -f infra/compose.yaml -f infra/compose.demo.yaml build backend frontend
+docker compose -f infra/compose.yaml -f infra/compose.demo.yaml run --rm backend python manage.py migrate --noinput
+docker compose -f infra/compose.yaml -f infra/compose.demo.yaml run --rm backend python manage.py seed_showcase
+docker compose -f infra/compose.yaml -f infra/compose.demo.yaml up --wait -d
 ```
 
----
+Open the [demo catalog](http://127.0.0.1:8081/) or go straight to the [Ubuntu comparison](http://127.0.0.1:8081/compare?showcase=1&distribution=Ubuntu+24.04). On subsequent runs, use the final command to start the existing demo. This stack binds to localhost and has its own database. It contains three fictional laptops and seven synthetic reports for Ubuntu 24.04 and Fedora 43.
 
-## 🤝 Contributing
+Open **Evidence** on the Firline battery result to see two reports that disagree. Switch to Fedora 43 to see how the selected release changes the results and report counts. The tables distinguish a failed test, a feature marked untested, absent hardware, and a result with no evidence.
 
-Community contributions keep the registry accurate and growing:
+Press **Ctrl K** or **Command K** anywhere to search the catalog. The desktop layout adapts the [original Hyprland-inspired draft](https://github.com/mauryapranav/hyperland-style-showcase).
 
-- **Submit Reports** — share your hardware + Linux distro experience
-- **Verify Specs** — suggest spec updates with manufacturer sources
-- **Driver Fixes** — post kernel parameters, modprobe configs, workarounds
-- **Code** — PRs welcome for new features, bug fixes, or design improvements
+![Hardware catalog with terminal search and distribution counts](docs/screenshots/catalog.png)
 
----
+![Ubuntu compatibility comparison with highlighted differences and expanded battery evidence](docs/screenshots/comparison.png)
 
-## 📊 Rating System
+![Firline Fieldbook 14 Linux compatibility card](docs/screenshots/compatibility.png)
 
-| Rating | Meaning |
-|--------|---------|
-| 🥇 **Gold** | Everything works out of the box |
-| 🥈 **Silver** | Most things work, minor issues only |
-| 🥉 **Bronze** | Usable with significant workarounds |
-| 💔 **Broken** | Does not boot or is entirely unusable |
----
+## Run locally
 
-*"Helping you find the silicon that speaks Linux."*
+With Docker Compose available, from the repository root:
+
+```powershell
+docker compose -f infra/compose.yaml up --wait -d db
+docker compose -f infra/compose.yaml build backend frontend
+docker compose -f infra/compose.yaml run --rm backend python manage.py migrate --noinput
+docker compose -f infra/compose.yaml up --build -d
+```
+
+Open `http://127.0.0.1:8080`. An empty catalog contains no sample compatibility claims. Create a local administrator and add catalog entries through Django admin:
+
+```powershell
+docker compose -f infra/compose.yaml exec backend python manage.py createsuperuser
+```
+
+Use `http://127.0.0.1:8080/admin/` for catalog data. To make an account a reviewer in the public workspace, set its registry role to Maintainer or Admin. A different contributor account is required for a reviewable test. Public accounts sign in through allauth's browser API.
+
+For native development, use Python 3.12, Node 24, and a local PostgreSQL database. Copy the example settings and configure the local database. Set `CSRF_TRUSTED_ORIGINS=http://127.0.0.1:3000` for local frontend requests. Run migrations against the local database before starting either application.
+
+```powershell
+python -m venv venv
+./venv/Scripts/python.exe -m pip install -r backend/requirements.txt
+./venv/Scripts/python.exe backend/manage.py migrate
+./venv/Scripts/python.exe backend/manage.py runserver 127.0.0.1:8000
+```
+
+In another terminal:
+
+```powershell
+npm --prefix frontend ci
+npm --prefix frontend run dev
+```
+
+## Verify
+
+```powershell
+./venv/Scripts/python.exe backend/manage.py test registry.tests --settings=silicon_registry.test_settings --noinput
+npm --prefix frontend test
+npm --prefix frontend run build
+python -m unittest discover -s infra/tests
+```
+
+The backend test profile uses temporary SQLite. CI also includes a disposable PostgreSQL service. The Windows browser smoke script uses Chrome, free ports 3000 and 8000, a built frontend and an isolated temporary database.
+
+```powershell
+./infra/browser-smoke.ps1
+```
+
+The [operations guide](docs/operations/deploy-and-recover.md) covers local setup, the separate public HTTPS profile, backups and recovery. See the [product and launch plan](docs/product-launch.md) for rollout and evidence quality gates. See the [rebuild ledger](docs/operations/rebuild-progress.md) for completed work and remaining release checks.
+
+## Community features and seed data
+
+Compatibility scores use published observations. The score combines 100 for works, 75 for a workaround, 50 for issues and 0 for fails, divided by the number of tested observations. Untested and absent features remain visible in coverage but are excluded from the score. Reports with no tested outcomes remain unscored. Hardware summaries keep different tested variants, host configurations and Linux environments separate.
+
+Contributor profiles and rankings show net reputation from approved rewards and penalties. A revised or retracted report keeps its historical reputation event. Groups are public discussions after moderator approval. Contributors propose a group against a component and Linux release from the catalog, then join an approved thread to post. Resolved threads are read-only.
+
+[Copy the GLM data collection prompt](docs/data-seeding-prompt.md). Its output is a sourced research file for human review before seeding.

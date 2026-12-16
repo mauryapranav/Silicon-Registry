@@ -1,0 +1,44 @@
+# Use with compose.yaml and a private environment file.
+name: silicon-registry-production
+services:
+  db:
+    environment:
+      POSTGRES_DB: silicon_registry
+      POSTGRES_USER: registry
+      POSTGRES_PASSWORD: ${REGISTRY_DB_PASSWORD:?Set REGISTRY_DB_PASSWORD}
+    ports: !reset []
+    restart: unless-stopped
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U registry -d silicon_registry']
+  backend:
+    environment:
+      DEBUG: "False"
+      SECRET_KEY: ${REGISTRY_SECRET_KEY:?Set REGISTRY_SECRET_KEY}
+      DATABASE_URL: postgresql://registry:${REGISTRY_DB_PASSWORD:?Set REGISTRY_DB_PASSWORD}@db:5432/silicon_registry
+      ALLOWED_HOSTS: ${REGISTRY_HOST:?Set REGISTRY_HOST},backend,127.0.0.1
+      CSRF_TRUSTED_ORIGINS: https://${REGISTRY_HOST:?Set REGISTRY_HOST}
+      MEDIA_ROOT: /app/media
+      ALLOW_DEMO_SEED: "False"
+      REGISTRY_PUBLIC_SIGNUP: "False"
+      GITHUB_CLIENT_ID: ${REGISTRY_GITHUB_CLIENT_ID:-}
+      GITHUB_SECRET: ${REGISTRY_GITHUB_SECRET:-}
+    volumes: !override
+      - registry_media:/app/media
+    restart: unless-stopped
+  frontend:
+    restart: unless-stopped
+  gateway:
+    ports: !override
+      - "80:80"
+      - "443:443"
+    environment:
+      REGISTRY_HOST: ${REGISTRY_HOST:?Set REGISTRY_HOST}
+    volumes: !override
+      - ./Caddyfile.production:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+volumes:
+  registry_media:
+  caddy_data:
+  caddy_config:

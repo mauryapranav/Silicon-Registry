@@ -1,0 +1,24 @@
+name: silicon-registry-demo
+services:
+  db:
+    environment:
+      POSTGRES_DB: silicon_registry_demo
+    ports: !reset []
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U registry_local -d silicon_registry_demo']
+  backend:
+    environment:
+      DATABASE_URL: postgresql://registry_local:local-only-change-before-any-deployment@db:5432/silicon_registry_demo
+      REGISTRY_DEMO_DATA: "True"
+      REGISTRY_PUBLIC_SIGNUP: "False"
+      CSRF_TRUSTED_ORIGINS: http://localhost:8081,http://127.0.0.1:8081
+    volumes: !override
+      - demo_media:/app/media
+  frontend:
+    environment:
+      REGISTRY_DEMO_DATA: "True"
+  gateway:
+    ports: !override
+      - "127.0.0.1:8081:80"
+volumes:
+  demo_media:

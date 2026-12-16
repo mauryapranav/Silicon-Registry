@@ -1,0 +1,68 @@
+name: silicon-registry-local
+services:
+  db:
+    image: postgres:17.11-bookworm
+    environment:
+      POSTGRES_DB: silicon_registry_local
+      POSTGRES_USER: registry_local
+      POSTGRES_PASSWORD: local-only-change-before-any-deployment
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U registry_local -d silicon_registry_local"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  backend:
+    build:
+      context: ../backend
+      dockerfile: ../infra/backend.Dockerfile
+    environment:
+      DEBUG: "True"
+      SECRET_KEY: local-only-not-a-deployment-secret
+      DATABASE_URL: postgresql://registry_local:local-only-change-before-any-deployment@db:5432/silicon_registry_local
+      ALLOWED_HOSTS: localhost,127.0.0.1,backend
+      CSRF_TRUSTED_ORIGINS: http://localhost:8080,http://127.0.0.1:8080
+      MEDIA_ROOT: /app/media
+      ALLOW_DEMO_SEED: "False"
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready/', timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - ./local-media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: ../infra/frontend.Dockerfile
+    environment:
+      BACKEND_URL: http://backend:8000
+      HOSTNAME: 0.0.0.0
+      NEXT_TELEMETRY_DISABLED: "1"
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:3000/scoring').then(response => { if (!response.ok) process.exit(1); }).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    depends_on:
+      backend:
+        condition: service_healthy
+  gateway:
+    image: caddy:2.11.8-alpine
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      frontend:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+volumes:
+  postgres_data:

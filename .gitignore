@@ -15,6 +15,12 @@ local_settings.py
 *.egg-info/
 dist/
 build/
+node_modules/
+.next/
+.superpowers/
+*.tsbuildinfo
+playwright-report/
+test-results/
 
 # AI / Agent tooling
 .gemini/
@@ -31,3 +37,6 @@ check_db.py
 db_export.json
 db_dump.json
 *.json.bak
+
+.npm-cache/
+.env.production

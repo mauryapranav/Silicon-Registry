@@ -1,0 +1,1485 @@
+{
+  "catalog": [
+    {
+      "id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad T14 Gen 6 (AMD) - Ryzen AI 7 PRO 350",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "AMD Ryzen AI 7 PRO 350 (8C/16T, 2.0/5.0 GHz)",
+        "graphics": "Integrated AMD Radeon 860M Graphics",
+        "npu": "Integrated AMD Ryzen AI, up to 50 TOPS",
+        "memory": "Two DDR5-5600 SODIMM slots, dual-channel, up to 64GB",
+        "storage": "One M.2 2280 PCIe 4.0 x4 NVMe SSD slot",
+        "display": "14 inch (up to 2.8K OLED)",
+        "regional_notes": "PSREF lists regional configurations such as 21QJ00FWGQ; Lenovo India product page lists ThinkPad T14 Gen 6 (14, AMD) as currently unavailable."
+      },
+      "sources": [
+        {
+          "url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_T14_Gen_6_AMD",
+          "title": "ThinkPad T14 Gen 6 (AMD) - Product - Lenovo PSREF",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "processor",
+            "integrated graphics",
+            "memory slots",
+            "storage slot"
+          ]
+        },
+        {
+          "url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadt/thinkpad-t14-gen-6-14-inch-amd/len101t0116",
+          "title": "ThinkPad T14 Gen 6 | 14 inch AMD AI Laptop for Businesses - Lenovo",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "India regional listing",
+            "unavailability status in India"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-t14-gen-6-intel-u7-255u-india",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad T14 Gen 6 (14 inch Intel) - Core Ultra 7 255U",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 7 255U",
+        "graphics": "Integrated Intel Graphics",
+        "memory": "32GB DDR5-5600 SODIMM (Arrow Lake platform supports two DDR5 SODIMM slots up to 64GB)",
+        "storage": "1TB M.2 2280 PCIe Gen4 TLC Opal SSD",
+        "wireless": "Intel Wi-Fi 7 / Intel Wi-Fi 6E, Bluetooth 5.4 (configuration dependent)",
+        "ports": "2x Thunderbolt 4 USB-C, 2x USB-A 5Gbps, HDMI 2.1, RJ45 Ethernet, 3.5mm audio jack",
+        "india_availability": "Available on Lenovo India (listed at INR 245,701)"
+      },
+      "sources": [
+        {
+          "url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadt/thinkpad-t14-gen-6-14-inch-intel/len101t0126",
+          "title": "ThinkPad T14 Gen 6 (Intel) | 14 inch Powerhouse With AI Performance",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "India availability",
+            "Core Ultra 7 255U configuration",
+            "ports and wireless options"
+          ]
+        },
+        {
+          "url": "https://psref.lenovo.com/product/ThinkPad/ThinkPad_T14_Gen_6_Intel",
+          "title": "ThinkPad T14 Gen 6 (Intel) - Product - Lenovo PSREF",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "memory slot architecture",
+            "platform specifications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-t14-gen-5-intel-21ml00fqms",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad T14 Gen 5 (Intel)",
+      "sku": "21ML00FQMS",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 7 155U (12C/14T, up to 4.8 GHz)",
+        "graphics": "Integrated Intel Graphics",
+        "npu": "Integrated Intel AI Boost, up to 11 TOPS",
+        "memory": "1x 16GB SODIMM DDR5-5600 (2 slots, up to 64GB)",
+        "storage": "256GB SSD M.2 2280 PCIe 4.0 x4 NVMe Opal 2.0",
+        "audio": "Realtek ALC3287 HD Audio codec"
+      },
+      "sources": [
+        {
+          "url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_T14_Gen_5_Intel",
+          "title": "ThinkPad T14 Gen 5 (Intel) - Product - Lenovo PSREF",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "processor",
+            "memory",
+            "storage",
+            "audio codec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-t14s-gen-3-amd-r7-6850u-qualcomm-wifi",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad T14s Gen 3 (AMD) - Ryzen 7 PRO 6850U (Qualcomm Wi-Fi 6E variant)",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "AMD Ryzen 7 PRO 6850U (8C, 2.7/4.7 GHz)",
+        "graphics": "Integrated AMD Radeon 680M Graphics",
+        "memory": "LPDDR5-6400 soldered, dual-channel, non-upgradable",
+        "storage": "One M.2 2280 PCIe 4.0 x4 NVMe SSD slot (up to 2TB)",
+        "audio": "Realtek ALC3287 HD Audio codec",
+        "wireless": "Qualcomm Wi-Fi 6E NFA725A / QCNFA765 (802.11ax 2x2 + Bluetooth); kept separate from MediaTek RZ616 Wi-Fi variant",
+        "ethernet": "No onboard Ethernet"
+      },
+      "sources": [
+        {
+          "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14s_Gen_3_AMD/ThinkPad_T14s_Gen_3_AMD_Spec.PDF",
+          "title": "ThinkPad T14s Gen 3 (AMD) - Lenovo PSREF",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "processor",
+            "graphics",
+            "wireless variant options",
+            "audio codec",
+            "ethernet absence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-x1-carbon-gen-11-21hmcto1wwde2",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 11 (Intel, AX211 Wi-Fi 6E)",
+      "sku": "21HMCTO1WWDE2",
+      "component_category": null,
+      "hardware_ids": [
+        "pci:8086:a708 (rev 01)",
+        "pci:8086:a7a1 (rev 04)",
+        "usb:8087:0033",
+        "usb:06cb:00fc"
+      ],
+      "specs": {
+        "machine_type": "21HM",
+        "graphics": "Integrated Intel Iris Xe Graphics (Raptor Lake-P, PCI 8086:a7a1)",
+        "wireless": "Intel Wi-Fi 6E AX211 2x2 vPro + Bluetooth (USB 8087:0033)",
+        "memory": "16GB LPDDR5-6400 soldered",
+        "storage": "512GB M.2 2280 PCIe Gen4 NVMe Opal SSD",
+        "display": "14 inch 2880x1800 IPS anti-glare, non-touch, 60 Hz",
+        "audio": "Realtek ALC3306 codec (per 21HM platform PSREF)"
+      },
+      "sources": [
+        {
+          "url": "https://psref.lenovo.com/Detail/ThinkPad_X1_Carbon_Gen_11?M=21HM0067GE",
+          "title": "ThinkPad X1 Carbon Gen 11 - 21HM0067GE - Lenovo PSREF",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "21HM platform specs",
+            "audio codec",
+            "ports"
+          ]
+        },
+        {
+          "url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/X1%20Carbon%20Gen%2011/trixie",
+          "title": "InstallingDebianOn/Thinkpad/X1 Carbon Gen 11/trixie - Debian Wiki",
+          "accessed_on": "2026-11-23",
+          "kind": "distribution_hardware_report",
+          "supports": [
+            "exact SKU 21HMCTO1WWDE2",
+            "PCI and USB hardware IDs",
+            "configured RAM and storage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-x1-carbon-gen-14-aura-intel-india",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 14 Aura Edition (14 inch Intel)",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Configurable from Intel Core Ultra 5 325 up to Intel Core Ultra X7 Series 3 vPro",
+        "graphics": "Integrated Intel Graphics / Integrated Intel Arc B390",
+        "memory": "32GB to 64GB LPDDR5x soldered",
+        "storage": "M.2 2280 PCIe Gen4/Gen5 SSD (256GB up to 2TB)",
+        "battery": "58Wh customer replaceable unit (CRU)",
+        "display": "14 inch 16:10 WUXGA IPS or 2.8K OLED 120Hz VRR",
+        "os_options": "Windows 11 Pro, Windows 11 Home, Linux, or No Operating System",
+        "india_availability": "Available on Lenovo India (configurable starting at INR 268,005)"
+      },
+      "sources": [
+        {
+          "url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159",
+          "title": "Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition (14, Intel)",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "India availability",
+            "processor and GPU options",
+            "Linux OS option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-e14-gen-7-intel-u5-226v-india",
+      "kind": "computer_variant",
+      "manufacturer": "Lenovo",
+      "model": "ThinkPad E14 Gen 7 (14 inch Intel) - Core Ultra 5 226V",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 5 226V",
+        "graphics": "Integrated Intel Arc 130V GPU",
+        "memory": "16GB LPDDR5X-8533 (Memory on Package)",
+        "storage": "512GB M.2 2242 PCIe Gen4 TLC Opal SSD",
+        "ports": "2x Thunderbolt 4",
+        "india_availability": "Available on Lenovo India"
+      },
+      "sources": [
+        {
+          "url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpade/thinkpad-e14-gen-7-14-inch-intel-laptop/len101t0143",
+          "title": "ThinkPad E14 Gen 7 (14 inch Intel) - Lenovo",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "India availability",
+            "Core Ultra 5 226V configuration",
+            "integrated GPU and RAM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp-elitebook-8-g1i-14-dm6m8pt-acj",
+      "kind": "computer_variant",
+      "manufacturer": "HP",
+      "model": "HP EliteBook 8 G1i 14 inch Notebook AI PC",
+      "sku": "DM6M8PT#ACJ",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 7 255H",
+        "graphics": "Intel Arc 140T GPU",
+        "memory": "32GB RAM",
+        "storage": "1TB SSD",
+        "display": "14 inch (35.6 cm) WUXGA (1920x1200)",
+        "india_availability": "In stock on HP Store India (MRP INR 282,374)"
+      },
+      "sources": [
+        {
+          "url": "https://www.hp.com/in-en/shop/products/laptops/hp-elitebook-8-g1i-14-inch-notebook-ai-pc-dm6m8pt-acj",
+          "title": "HP EliteBook 8 G1i 14 inch Notebook AI PC",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability",
+            "GPU"
+          ]
+        },
+        {
+          "url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=hp-elitebook",
+          "title": "HP HP Elitebook Laptops | HP Store India",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "processor",
+            "RAM",
+            "storage",
+            "display",
+            "India stock status"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp-elitebook-8-g1a-14-dk7q9pt-acj",
+      "kind": "computer_variant",
+      "manufacturer": "HP",
+      "model": "HP EliteBook 8 G1a 14 inch Notebook Next Gen AI PC",
+      "sku": "DK7Q9PT#ACJ",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "AMD Ryzen AI 7 PRO 350",
+        "graphics": "AMD Radeon 860M Graphics",
+        "memory": "16GB RAM",
+        "storage": "512GB SSD",
+        "display": "14 inch (35.6 cm) WUXGA (1920x1200)",
+        "india_availability": "In stock on HP Store India (MRP INR 211,555)"
+      },
+      "sources": [
+        {
+          "url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=hp-elitebook",
+          "title": "HP HP Elitebook Laptops | HP Store India",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability",
+            "processor",
+            "GPU",
+            "RAM",
+            "storage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp-elitebook-6-g1i-14-dk7r7pt-acj",
+      "kind": "computer_variant",
+      "manufacturer": "HP",
+      "model": "HP EliteBook 6 G1i 14 inch Notebook AI PC",
+      "sku": "DK7R7PT#ACJ",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 7 255H",
+        "graphics": "Intel Arc 140T GPU",
+        "memory": "16GB RAM",
+        "storage": "1TB SSD",
+        "display": "14 inch (35.6 cm) WUXGA (1920x1200)",
+        "india_availability": "In stock on HP Store India (MRP INR 195,201)"
+      },
+      "sources": [
+        {
+          "url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=hp-elitebook",
+          "title": "HP HP Elitebook Laptops | HP Store India",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability",
+            "processor",
+            "GPU",
+            "RAM",
+            "storage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp-probook-4-g1i-14-dk7r9pt-acj",
+      "kind": "computer_variant",
+      "manufacturer": "HP",
+      "model": "HP ProBook 4 G1i 14 inch Notebook AI PC",
+      "sku": "DK7R9PT#ACJ",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "display": "14 inch (35.56 cm)",
+        "india_availability": "Listed on HP Store India"
+      },
+      "sources": [
+        {
+          "url": "https://www.hp.com/in-en/shop/products/laptops/hp-probook-4-g1i-14-inch-notebook-ai-pc-dk7r9pt-acj",
+          "title": "HP ProBook 4 G1i 14 inch Notebook AI PC",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dell-pro-7-13-amd-p713265-india",
+      "kind": "computer_variant",
+      "manufacturer": "Dell",
+      "model": "Dell Pro 7 13 Inch Laptop (AMD)",
+      "sku": "P713265",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "AMD Ryzen AI PRO 400 Series (Ryzen 5 AI PRO 435, AI 7 PRO 450, AI 9 PRO 465, or AI 9 HX PRO 470)",
+        "graphics": "Integrated AMD Radeon Graphics",
+        "memory": "16GB, 32GB, or 64GB LPDDR5x up to 8533 MT/s (onboard)",
+        "storage": "M.2 2230/2280 PCIe Gen4/Gen5 NVMe SSD (256GB to 2TB)",
+        "display": "13.3 inch WUXGA (1920x1200)",
+        "os_options": "Includes Ubuntu Linux 24.04 LTS, Windows 11, or No OS",
+        "india_availability": "Listed on Dell India"
+      },
+      "sources": [
+        {
+          "url": "https://www.dell.com/en-in/shop/dell-laptops/spd/DellPro713P713265",
+          "title": "Dell Pro 7 13 Inch Laptop | AMD GPT",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "model code P713265",
+            "India availability",
+            "processor options",
+            "Ubuntu 24.04 LTS OS option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asus-expertbook-p5-g1-16-p5606cca-india",
+      "kind": "computer_variant",
+      "manufacturer": "ASUS",
+      "model": "ASUS ExpertBook P5 G1 (16 inch Intel)",
+      "sku": "P5606CCA",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Ultra 5 225H or Core Ultra 7 255H",
+        "graphics": "Intel Graphics",
+        "memory": "16GB DDR5 SO-DIMM (2x DDR5 SO-DIMM slots, up to 64GB)",
+        "storage": "512GB or 1TB M.2 2280 PCIe 4.0 NVMe SSD (plus 1x M.2 2230 PCIe 4.0 slot)",
+        "wireless": "Wi-Fi 7 (802.11be) tri-band 2x2 + Bluetooth 5.4",
+        "ethernet": "1x RJ45 Gigabit Ethernet",
+        "ports": "1x Thunderbolt 4, 2x USB 3.2 Gen 1 Type-A, 1x USB 3.2 Gen 2 Type-C, HDMI 2.1 TMDS, 3.5mm combo jack",
+        "india_availability": "Listed on ASUS India"
+      },
+      "sources": [
+        {
+          "url": "https://www.asus.com/in/laptops/for-work/expertbook/asus-expertbook-p5-g1-16-intel/techspec/",
+          "title": "ASUS ExpertBook P5 G1 (16\" Intel) - Tech Specs｜Laptops For Work",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU P5606CCA",
+            "India availability",
+            "processor, memory, storage, wireless and ports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acer-swift-air-14-sfa14-i31-india",
+      "kind": "computer_variant",
+      "manufacturer": "Acer",
+      "model": "Acer Swift Air 14",
+      "sku": "SFA14-I31",
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "Intel Core Series 3 processor with built-in NPU",
+        "memory": "Up to 16GB LPDDR5",
+        "storage": "Up to 512GB SSD",
+        "display": "14 inch 120 Hz, 100% sRGB",
+        "wireless": "Wi-Fi 6E",
+        "ports": "Dual Thunderbolt 4 Type-C",
+        "india_availability": "Listed on Acer India"
+      },
+      "sources": [
+        {
+          "url": "https://www.acer.com/in-en/laptops/swift/swift-air-14-sfa14-i31",
+          "title": "Acer Swift Air 14 (SFA14-I31) | Windows 11 Laptop",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU SFA14-I31",
+            "India availability",
+            "key specifications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "framework-laptop-13-amd-ryzen-ai-300",
+      "kind": "computer_variant",
+      "manufacturer": "Framework",
+      "model": "Framework Laptop 13 (AMD Ryzen AI 300 Series)",
+      "sku": null,
+      "component_category": null,
+      "hardware_ids": [],
+      "specs": {
+        "processor": "AMD Ryzen AI 300 Series (Ryzen 5, Ryzen 7, or Ryzen 9 HX 370)",
+        "graphics": "Integrated AMD Radeon RDNA 3.5 graphics",
+        "memory": "Two DDR5-5600 slots, upgradeable up to 96GB",
+        "storage": "One M.2 2280 PCIe 4.0 NVMe slot, up to 8TB",
+        "wireless": "AMD RZ717 Wi-Fi 7 module",
+        "ports": "4x Expansion Card slots (rear 2x USB4, front 2x USB 3.2 + DisplayPort)"
+      },
+      "sources": [
+        {
+          "url": "https://frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series",
+          "title": "Introducing the Framework Laptop 13 powered by AMD Ryzen",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "processor",
+            "AMD RZ717 Wi-Fi 7 module",
+            "memory, storage and expansion ports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-wifi-6e-ax210",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Wi-Fi 6E AX210 (Gig+)",
+      "sku": null,
+      "component_category": "wifi",
+      "hardware_ids": [
+        "pci:8086:2725"
+      ],
+      "specs": {
+        "codename": "Typhoon Peak",
+        "wifi_standard": "Wi-Fi 6E (802.11ax)",
+        "bands": "2.4 GHz, 5 GHz, 6 GHz (160 MHz)",
+        "tx_rx_streams": "2x2",
+        "max_speed": "2.4 Gbps",
+        "bluetooth_version": "5.4",
+        "form_factor": "M.2 2230, M.2 1216",
+        "interface": "Wi-Fi (PCIe), Bluetooth (USB)"
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/204836/intel-wifi-6e-ax210-gig/specifications.html",
+          "title": "Intel® Wi-Fi 6E AX210 (Gig+) - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "wireless specifications",
+            "form factor",
+            "interface"
+          ]
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2350883",
+          "title": "kwin crashes when flatpak is loaded, and sometimes native apps",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "PCI ID 8086:2725"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-wifi-6-ax200",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Wi-Fi 6 AX200 (Gig+)",
+      "sku": null,
+      "component_category": "wifi",
+      "hardware_ids": [
+        "pci:8086:2723 (rev 1a)"
+      ],
+      "specs": {
+        "codename": "Cyclone Peak",
+        "wifi_standard": "Wi-Fi 6 (802.11ax)",
+        "bands": "2.4 GHz, 5 GHz (160 MHz)",
+        "tx_rx_streams": "2x2",
+        "max_speed": "2.4 Gbps",
+        "form_factor": "M.2 2230, M.2 1216",
+        "interface": "Wi-Fi (PCIe), Bluetooth (USB)"
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/189347/intel-wifi-6-ax200-gig/specifications.html",
+          "title": "Intel® Wi-Fi 6 AX200 (Gig+) - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "wireless specifications",
+            "form factor",
+            "interface"
+          ]
+        },
+        {
+          "url": "https://bugzilla.kernel.org/show_bug.cgi?id=204589",
+          "title": "204589 – Bluetooth touchpad (Apple Magic Trackpad) disconnects",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "PCI ID 8086:2723 (rev 1a)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-wifi-7-be200",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Wi-Fi 7 BE200",
+      "sku": null,
+      "component_category": "wifi",
+      "hardware_ids": [
+        "pci:8086:272b (subsys 1774, rev 0x472)"
+      ],
+      "specs": {
+        "wifi_standard": "Wi-Fi 7 (802.11be)",
+        "bands": "2.4 GHz, 5 GHz, 6 GHz",
+        "tx_rx_streams": "2x2",
+        "max_speed": "5.8 Gbps (320 MHz, 4096-QAM)",
+        "bluetooth_version": "5.4",
+        "form_factor": "M.2 2230, M.2 1216",
+        "interface": "M.2 PCIe, USB"
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/230078/intel-wifi-7-be200/specifications.html",
+          "title": "Intel® Wi-Fi 7 BE200 - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "wireless specifications",
+            "form factor",
+            "interface"
+          ]
+        },
+        {
+          "url": "https://bugzilla.kernel.org/show_bug.cgi?id=219974",
+          "title": "My Intel Killer BE200 is recognised as BE202, on newer kernel Wifi",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "PCI device ID 272b",
+            "subsystem 1774",
+            "revision 0x472"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tp-link-archer-tx3000e-india",
+      "kind": "component",
+      "manufacturer": "TP-Link",
+      "model": "Archer TX3000E AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+      "sku": "Archer TX3000E",
+      "component_category": "wifi",
+      "hardware_ids": [],
+      "specs": {
+        "interface": "PCI Express x1/x4/x8/x16 (Wi-Fi), F_USB 2.0 header (Bluetooth)",
+        "wifi_standard": "IEEE 802.11ax/ac/n/a 5 GHz, 802.11ax/n/g/b 2.4 GHz",
+        "bluetooth_version": "5.3",
+        "vendor_os_support_claim": "Windows 11/10 (64-bit) only",
+        "india_availability": "Listed on TP-Link India"
+      },
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/in/home-networking/pci-adapter/archer-tx3000e/",
+          "title": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability",
+            "hardware interface and wireless specs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tp-link-ub500-rtl8761bu-india",
+      "kind": "component",
+      "manufacturer": "TP-Link",
+      "model": "UB500 Bluetooth 5.3 Nano USB Adapter (RTL8761BU variant)",
+      "sku": "UB500",
+      "component_category": "bluetooth",
+      "hardware_ids": [
+        "usb:2357:0604"
+      ],
+      "specs": {
+        "chipset": "Realtek RTL8761BU",
+        "bluetooth_version": "5.3",
+        "interface": "USB",
+        "vendor_os_support_claim": "Windows 11/10/8.1/7",
+        "india_availability": "Listed on TP-Link India (regional versions include V2.80 IN)"
+      },
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/in/home-networking/adapter/ub500/",
+          "title": "UB500 | Bluetooth 5.3 Nano USB Adapter | TP-Link India",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU",
+            "India availability",
+            "Bluetooth 5.3 specs"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/in/support/download/ub500/",
+          "title": "Download for UB500 | TP-Link India",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "India regional hardware revisions including V2.80"
+          ]
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2521504",
+          "title": "2521504 – btusb: RTL8761BU enters infinite USB reset loop due to",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "USB ID 2357:0604",
+            "Realtek RTL8761BU chipset"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-ethernet-controller-i226-v",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Ethernet Controller I226-V",
+      "sku": null,
+      "component_category": "ethernet",
+      "hardware_ids": [],
+      "specs": {
+        "codename": "Foxville",
+        "data_rate": "2.5G (NBASE-T)",
+        "port_configuration": "Single",
+        "interface": "PCIe 3.1 x1",
+        "tdp": "1.3 W",
+        "jumbo_frames": true
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/210599/intel-ethernet-controller-i226v/specifications.html",
+          "title": "Intel® Ethernet Controller I226-V - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "Ethernet speed",
+            "PCIe interface",
+            "TDP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realtek-rtl8125-2-5gbe",
+      "kind": "component",
+      "manufacturer": "Realtek",
+      "model": "RTL8125 2.5G Ethernet Controller",
+      "sku": "RTL8125",
+      "component_category": "ethernet",
+      "hardware_ids": [
+        "pci:10ec:8125"
+      ],
+      "specs": {
+        "data_rate": "2.5G Ethernet",
+        "interface": "PCIe 2.0",
+        "family_variants": "RTL8125 / RTL8125B(G) / RTL8125D / RTL8125K / RTL8125BP / RTL8125CP"
+      },
+      "sources": [
+        {
+          "url": "https://www.realtek.com/Article/NewsDetail?id=2590&app_id=18",
+          "title": "Realtek Launches World's First Single-Chip 2.5G Ethernet Controller",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "2.5G speed",
+            "PCIe 2.0 interface"
+          ]
+        },
+        {
+          "url": "https://www.realtek.com/Download/List?cate_id=584",
+          "title": "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controller Software",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "RTL8125 controller family variants"
+          ]
+        },
+        {
+          "url": "https://bugzilla.kernel.org/show_bug.cgi?id=206969",
+          "title": "r8169: issues on RTL8110s with TSO enabled - Kernel Bugzilla",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "PCI ID 10ec:8125"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-rx-7800-xt",
+      "kind": "component",
+      "manufacturer": "AMD",
+      "model": "AMD Radeon RX 7800 XT",
+      "sku": null,
+      "component_category": "graphics",
+      "hardware_ids": [
+        "pci:1002:747e"
+      ],
+      "specs": {
+        "compute_units": 60,
+        "stream_processors": 3840,
+        "memory": "16GB GDDR6 (256-bit, up to 19.5 Gbps)",
+        "typical_board_power": "263 W",
+        "outputs": "DisplayPort 2.1, HDMI 2.1",
+        "codecs": "H.264, H.265/HEVC, AV1 hardware decode and encode"
+      },
+      "sources": [
+        {
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+          "title": "Radeon™ RX 7800 XT - AMD",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "GPU compute and memory specs",
+            "board power",
+            "display outputs and codecs"
+          ]
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2350883",
+          "title": "kwin crashes when flatpak is loaded, and sometimes native apps",
+          "accessed_on": "2026-11-23",
+          "kind": "maintainer_issue",
+          "supports": [
+            "PCI ID 1002:747e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-a750-graphics",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Arc A750 Graphics",
+      "sku": "A750",
+      "component_category": "graphics",
+      "hardware_ids": [
+        "pci:8086:56a1"
+      ],
+      "specs": {
+        "architecture": "Xe HPG (Alchemist)",
+        "xe_cores": 28,
+        "memory": "8GB GDDR6 (256-bit, 16 Gbps)",
+        "typical_board_power": "225 W",
+        "interface": "PCIe 4.0 x16",
+        "outputs": "DisplayPort 2.0, HDMI 2.1, HDMI 2.0b",
+        "codecs": "H.264, H.265/HEVC, AV1 hardware encode and decode"
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html",
+          "title": "Intel® Arc™ A750 Graphics - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU A750",
+            "PCI Device ID 0x56A1",
+            "GPU and memory specifications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-b580-graphics",
+      "kind": "component",
+      "manufacturer": "Intel",
+      "model": "Intel Arc B580 Graphics",
+      "sku": "B580",
+      "component_category": "graphics",
+      "hardware_ids": [
+        "pci:8086:e20b"
+      ],
+      "specs": {
+        "architecture": "Xe2 (Battlemage)",
+        "xe_cores": 20,
+        "memory": "12GB GDDR6 (192-bit, 19 Gbps)",
+        "typical_board_power": "190 W",
+        "interface": "PCIe 4.0 x8",
+        "outputs": "HDMI 2.1, DisplayPort 2.1",
+        "codecs": "H.264, H.265/HEVC, AV1 hardware encode and decode"
+      },
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+          "title": "Intel® Arc™ B580 Graphics - Product Specifications",
+          "accessed_on": "2026-11-23",
+          "kind": "vendor_spec",
+          "supports": [
+            "exact model",
+            "SKU B580",
+            "PCI Device ID 0xE20B",
+            "GPU and memory specifications"
+          ]
+        }
+      ]
+    }
+  ],
+  "distributions": [
+    {
+      "name": "Debian",
+      "release": "13 (trixie)",
+      "source": {
+        "url": "https://www.debian.org/releases/trixie/",
+        "title": "Debian “trixie” Release Information",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Debian",
+      "release": "12 (bookworm)",
+      "source": {
+        "url": "https://www.debian.org/releases/bookworm/",
+        "title": "Debian “bookworm” Release Information",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Ubuntu",
+      "release": "24.04 LTS",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "title": "Ubuntu release cycle",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Ubuntu",
+      "release": "26.04 LTS",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "title": "Ubuntu release cycle",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "33",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/eol/",
+        "title": "End of Life Releases - Fedora Documentation",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "34",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/eol/",
+        "title": "End of Life Releases - Fedora Documentation",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "39",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/eol/",
+        "title": "End of Life Releases - Fedora Documentation",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "41",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/eol/",
+        "title": "End of Life Releases - Fedora Documentation",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "42",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/eol/",
+        "title": "End of Life Releases - Fedora Documentation",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "43",
+      "source": {
+        "url": "https://docs.fedoraproject.org/en-US/releases/",
+        "title": "Fedora Linux Releases",
+        "accessed_on": "2026-11-23"
+      }
+    },
+    {
+      "name": "Fedora Linux",
+      "release": "44",
+      "source": {
+        "url": "https://fedoraproject.org/wiki/Releases/44/ChangeSet",
+        "title": "Releases/44/ChangeSet - Fedora Project Wiki",
+        "accessed_on": "2026-11-23"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "distribution": "Debian",
+      "release": "13 (trixie)",
+      "kernel": "6.12.73",
+      "tested_on": "2026-04-07",
+      "feature": "display_graphics",
+      "outcome": "works",
+      "summary": "Integrated AMD graphics functioned properly with the default amdgpu driver on Debian 13 (trixie) using kernel 6.12.73; enabling the TearFree option in X11 configuration was noted as an optional improvement against screen tearing.",
+      "workaround": null,
+      "source": {
+        "url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/T14AMDGen6/trixie",
+        "title": "InstallingDebianOn/Thinkpad/T14AMDGen6/trixie - Debian Wiki",
+        "accessed_on": "2026-11-23",
+        "kind": "distribution_hardware_report",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "distribution": "Debian",
+      "release": "13 (trixie)",
+      "kernel": "6.12.73",
+      "tested_on": "2026-04-07",
+      "feature": "suspend",
+      "outcome": "works",
+      "summary": "System suspend worked reliably on Debian 13 (trixie) with kernel 6.12.73.",
+      "workaround": null,
+      "source": {
+        "url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/T14AMDGen6/trixie",
+        "title": "InstallingDebianOn/Thinkpad/T14AMDGen6/trixie - Debian Wiki",
+        "accessed_on": "2026-11-23",
+        "kind": "distribution_hardware_report",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "distribution": "Debian",
+      "release": "13 (trixie)",
+      "kernel": "6.12.73",
+      "tested_on": "2026-04-07",
+      "feature": "hibernation",
+      "outcome": "not_tested",
+      "summary": "Hibernation was explicitly noted as not tested in the Debian 13 (trixie) report.",
+      "workaround": null,
+      "source": {
+        "url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/T14AMDGen6/trixie",
+        "title": "InstallingDebianOn/Thinkpad/T14AMDGen6/trixie - Debian Wiki",
+        "accessed_on": "2026-11-23",
+        "kind": "distribution_hardware_report",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "distribution": "Debian",
+      "release": "13 (trixie)",
+      "kernel": "6.12.73",
+      "tested_on": "2026-04-07",
+      "feature": "fingerprint_reader",
+      "outcome": "fails",
+      "summary": "After installing Debian 13 (trixie) with Secure Boot disabled on kernel 6.12.73, the integrated fingerprint reader did not work while other core laptop functions worked.",
+      "workaround": null,
+      "source": {
+        "url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/T14AMDGen6/trixie",
+        "title": "InstallingDebianOn/Thinkpad/T14AMDGen6/trixie - Debian Wiki",
+        "accessed_on": "2026-11-23",
+        "kind": "distribution_hardware_report",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14s-gen-3-amd-r7-6850u-qualcomm-wifi",
+      "distribution": "Fedora Linux",
+      "release": "39",
+      "kernel": "6.7.4-200.fc39.x86_64",
+      "tested_on": "2024-02-04",
+      "feature": "suspend",
+      "outcome": "fails",
+      "summary": "Suspend broke on ThinkPad T14s Gen 3 AMD (Ryzen 7 PRO 6850U) equipped with the Qualcomm QCNFA765 Wi-Fi adapter using the ath11k driver under Fedora 39 kernel 6.7.4-200.fc39.x86_64.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2262577",
+        "title": "2262577 – kernel-6.7.4 broken suspend (QCNFA765 ath11k)",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "41",
+      "kernel": "6.11.4-301.fc41.x86_64",
+      "tested_on": "2025-01-10",
+      "feature": "wifi_6ghz_wpa3",
+      "outcome": "works",
+      "summary": "Connecting to a 6 GHz WPA3 wireless network succeeded with an Intel AX210 (rev 1a) on Fedora 41 running kernel 6.11.4-301.fc41.x86_64.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2336909",
+        "title": "2336909 – 6ghz wifi auth broken on fedora 41 - Red Hat Bugzilla",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "41",
+      "kernel": "6.12.9-200.fc41.x86_64",
+      "tested_on": "2025-01-10",
+      "feature": "wifi_6ghz_wpa3",
+      "outcome": "fails",
+      "summary": "6 GHz WPA3 authentication timed out with an Intel AX210 (rev 1a) against a Ubiquiti U7 Pro access point on Fedora 41 kernel 6.12.9-200.fc41.x86_64; the reporter later noted that Ubiquiti AP firmware 8.0.23 addressed the failure.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2336909",
+        "title": "2336909 – 6ghz wifi auth broken on fedora 41 - Red Hat Bugzilla",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "41",
+      "kernel": "6.12.10-200.fc41.x86_64",
+      "tested_on": "2025-01-19",
+      "feature": "wifi_6ghz_wpa3",
+      "outcome": "fails",
+      "summary": "6 GHz WPA3 authentication continued to fail with a timeout on Fedora 41 kernel 6.12.10-200.fc41.x86_64 using the Intel AX210 (rev 1a).",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2336909",
+        "title": "2336909 – 6ghz wifi auth broken on fedora 41 - Red Hat Bugzilla",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "42",
+      "kernel": "6.12.0-0.rc5.20241031git0fc810ae3ae1.47.fc42.x86_64",
+      "tested_on": "2025-01-20",
+      "feature": "wifi_6ghz_wpa3",
+      "outcome": "works",
+      "summary": "During kernel bisection on a Fedora 42 development kernel build from 2024-10-31, 6 GHz WPA3 wireless authentication worked with the Intel AX210 (rev 1a).",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2336909",
+        "title": "2336909 – 6ghz wifi auth broken on fedora 41 - Red Hat Bugzilla",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "42",
+      "kernel": "6.12.0-0.rc5.20241101git6c52d4da1c74.48.fc42.x86_64",
+      "tested_on": "2025-01-20",
+      "feature": "wifi_6ghz_wpa3",
+      "outcome": "fails",
+      "summary": "During kernel bisection on a Fedora 42 development kernel build from 2024-11-01, 6 GHz WPA3 wireless authentication failed with the Intel AX210 (rev 1a).",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2336909",
+        "title": "2336909 – 6ghz wifi auth broken on fedora 41 - Red Hat Bugzilla",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "34",
+      "kernel": "5.11.2-300.fc34.x86_64",
+      "tested_on": "2021-03-21",
+      "feature": "wifi_initialization",
+      "outcome": "works",
+      "summary": "The Intel AX210 initialized cleanly under iwlwifi on Fedora 34 kernel 5.11.2-300.fc34.x86_64 without firmware startup timeouts.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.kernel.org/show_bug.cgi?id=212371",
+        "title": "iwlwifi: \"Timeout waiting for PNVM load!\" with AX210 on 5.11.3+ and",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "34",
+      "kernel": "5.11.3-300.fc34.x86_64",
+      "tested_on": "2021-03-21",
+      "feature": "wifi_initialization",
+      "outcome": "fails",
+      "summary": "On Fedora 34 kernel 5.11.3-300.fc34.x86_64, iwlwifi detected the Intel AX210 but failed during firmware startup with a timeout, preventing NetworkManager from using the adapter.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.kernel.org/show_bug.cgi?id=212371",
+        "title": "iwlwifi: \"Timeout waiting for PNVM load!\" with AX210 on 5.11.3+ and",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "distribution": "Fedora Linux",
+      "release": "33",
+      "kernel": "5.11.7-200.fc33.x86_64+debug",
+      "tested_on": "2021-03-21",
+      "feature": "wifi_initialization",
+      "outcome": "fails",
+      "summary": "On Fedora 33 kernel 5.11.7-200.fc33.x86_64+debug, iwlwifi failed to initialize Intel AX210 firmware and NetworkManager could not detect a usable wireless interface.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.kernel.org/show_bug.cgi?id=212371",
+        "title": "iwlwifi: \"Timeout waiting for PNVM load!\" with AX210 on 5.11.3+ and",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "tp-link-ub500-rtl8761bu-india",
+      "distribution": "Fedora Linux",
+      "release": "44",
+      "kernel": "7.1.8-200.fc44.x86_64",
+      "tested_on": "2026-08-22",
+      "feature": "bluetooth_peripherals",
+      "outcome": "works",
+      "summary": "The TP-Link UB500 USB Bluetooth adapter (USB ID 2357:0604, Realtek RTL8761BU chipset) worked normally with Bluetooth peripherals on Fedora 44 kernel 7.1.8-200.fc44.x86_64 (and 7.1.7-200.fc44.x86_64).",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2521504",
+        "title": "2521504 – btusb: RTL8761BU enters infinite USB reset loop due to",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    },
+    {
+      "subject_id": "tp-link-ub500-rtl8761bu-india",
+      "distribution": "Fedora Linux",
+      "release": "44",
+      "kernel": "7.1.9-200.fc44.x86_64",
+      "tested_on": "2026-08-22",
+      "feature": "bluetooth_peripherals",
+      "outcome": "fails",
+      "summary": "A kernel regression in Fedora 44 kernel 7.1.9-200.fc44.x86_64 caused the TP-Link UB500 (2357:0604, RTL8761BU) to time out on Low Energy scan enable roughly 30 seconds after firmware load, entering a repeating USB reset loop that dropped all Bluetooth mice, keyboards, controllers, and headsets.",
+      "workaround": null,
+      "source": {
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2521504",
+        "title": "2521504 – btusb: RTL8761BU enters infinite USB reset loop due to",
+        "accessed_on": "2026-11-23",
+        "kind": "maintainer_issue",
+        "supports": [
+          "tested hardware",
+          "environment",
+          "feature outcome"
+        ]
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+      "reason": "Debian Wiki mentions subsequent camera (kernel 6.12.74) and Bluetooth (kernel 6.12.88) regressions, but does not record explicit test dates separate from the page modification timestamp; exact retail SKU of the tested laptop is also not stated. Ubuntu Certified listing lacks feature-by-feature test details and test date.",
+      "candidate_url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/T14AMDGen6/trixie"
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-6-intel-u7-255u-india",
+      "reason": "Model appears in the Ubuntu Certified Laptops catalog, which does not expose feature-by-feature test outcomes, running kernel, and test date in the listing. Exact Lenovo India MTM SKU was not visible in the retrieved product page snippet.",
+      "candidate_url": "https://ubuntu.com/certified/laptops?q=&category=Laptop&vendor=Lenovo&limit=11&offset=242"
+    },
+    {
+      "subject_id": "lenovo-thinkpad-t14-gen-5-intel-21ml00fqms",
+      "reason": "Model family appears in the Ubuntu Certified Laptops catalog without feature-by-feature test results or test dates tied specifically to SKU 21ML00FQMS.",
+      "candidate_url": "https://ubuntu.com/certified/laptops?q=&category=Laptop&vendor=Lenovo&limit=11&offset=242"
+    },
+    {
+      "subject_id": "lenovo-thinkpad-x1-carbon-gen-11-21hmcto1wwde2",
+      "reason": "Debian Wiki page documents SKU 21HMCTO1WWDE2, hardware IDs, and Secure Boot, Thunderbolt dock, and firmware notes for Debian trixie, but retrieved content did not state an explicit test date or running kernel version.",
+      "candidate_url": "https://wiki.debian.org/InstallingDebianOn/Thinkpad/X1%20Carbon%20Gen%2011/trixie"
+    },
+    {
+      "subject_id": "lenovo-thinkpad-x1-carbon-gen-14-aura-intel-india",
+      "reason": "Lenovo India lists Linux as a configurable OS option, but vendor support claims are not documented hardware tests and no feature-by-feature Linux test with distro, kernel, and test date was found.",
+      "candidate_url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159"
+    },
+    {
+      "subject_id": "lenovo-thinkpad-e14-gen-7-intel-u5-226v-india",
+      "reason": "Exact MTM SKU and publicly documented Linux hardware test results tied to distribution release, running kernel, and test date were not found.",
+      "candidate_url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpade/thinkpad-e14-gen-7-14-inch-intel-laptop/len101t0143"
+    },
+    {
+      "subject_id": "hp-elitebook-8-g1i-14-dm6m8pt-acj",
+      "reason": "No publicly documented Linux hardware test tied to HP India SKU DM6M8PT#ACJ with distribution release, running kernel, test date, and feature results was found.",
+      "candidate_url": "https://www.hp.com/in-en/shop/products/laptops/hp-elitebook-8-g1i-14-inch-notebook-ai-pc-dm6m8pt-acj"
+    },
+    {
+      "subject_id": "hp-elitebook-8-g1a-14-dk7q9pt-acj",
+      "reason": "No publicly documented Linux hardware test tied to HP India SKU DK7Q9PT#ACJ with distribution release, running kernel, test date, and feature results was found.",
+      "candidate_url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=hp-elitebook"
+    },
+    {
+      "subject_id": "hp-elitebook-6-g1i-14-dk7r7pt-acj",
+      "reason": "No publicly documented Linux hardware test tied to HP India SKU DK7R7PT#ACJ with distribution release, running kernel, test date, and feature results was found.",
+      "candidate_url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=hp-elitebook"
+    },
+    {
+      "subject_id": "hp-probook-4-g1i-14-dk7r9pt-acj",
+      "reason": "Retrieved HP India product snippet lacked detailed subsystem specs (CPU/Wi-Fi/audio) and no documented Linux hardware test was found for SKU DK7R9PT#ACJ.",
+      "candidate_url": "https://www.hp.com/in-en/shop/products/laptops/hp-probook-4-g1i-14-inch-notebook-ai-pc-dk7r9pt-acj"
+    },
+    {
+      "subject_id": "dell-pro-7-13-amd-p713265-india",
+      "reason": "Dell India lists Ubuntu Linux 24.04 LTS as an OS configuration option, but vendor OS offerings without feature-by-feature test outcomes, running kernel, and test date do not qualify as observations.",
+      "candidate_url": "https://www.dell.com/en-in/shop/dell-laptops/spd/DellPro713P713265"
+    },
+    {
+      "subject_id": "asus-expertbook-p5-g1-16-p5606cca-india",
+      "reason": "Installed Wi-Fi 7 and Gigabit Ethernet chipsets are not named on the ASUS India spec sheet, and no documented Linux hardware test tied to P5606CCA was found.",
+      "candidate_url": "https://www.asus.com/in/laptops/for-work/expertbook/asus-expertbook-p5-g1-16-intel/techspec/"
+    },
+    {
+      "subject_id": "acer-swift-air-14-sfa14-i31-india",
+      "reason": "Exact internal Wi-Fi 6E and audio chipsets are not disclosed on the Acer India product page, and no documented Linux hardware test tied to SFA14-I31 was found.",
+      "candidate_url": "https://www.acer.com/in-en/laptops/swift/swift-air-14-sfa14-i31"
+    },
+    {
+      "subject_id": "framework-laptop-13-amd-ryzen-ai-300",
+      "reason": "Debian Wiki guide for Framework Laptop 13 AMD Ryzen AI 300 Series documents Debian 13 (trixie) configuration details (such as fwupd and battery charge control), but retrieved snippets omitted an explicit test date and running kernel version per feature; India availability is also unverified.",
+      "candidate_url": "https://wiki.debian.org/InstallingDebianOn/Framework/Laptop13/AMD_Ryzen_AI_300_Series"
+    },
+    {
+      "subject_id": "intel-wifi-6-ax200",
+      "reason": "Kernel Bugzilla 204589 confirms PCI ID 8086:2723 (rev 1a) and notes Bluetooth touchpad disconnects on Fedora, but the retrieved snippet omitted the Fedora release, running kernel version, and test date.",
+      "candidate_url": "https://bugzilla.kernel.org/show_bug.cgi?id=204589"
+    },
+    {
+      "subject_id": "intel-wifi-7-be200",
+      "reason": "Kernel Bugzilla 221675 documents a deterministic 6 GHz 320 MHz EHT/MLO firmware crash on kernel 7.1.1 compared with stable 160 MHz operation on kernel 7.0.0 (reported 2026-06-21), and Bugzilla 219974 documents Killer BE200 (272b/1774) naming on kernel 6.13.8, but neither report specifies the tested Linux distribution release.",
+      "candidate_url": "https://bugzilla.kernel.org/show_bug.cgi?id=221675"
+    },
+    {
+      "subject_id": "tp-link-archer-tx3000e-india",
+      "reason": "TP-Link India spec sheet does not disclose internal Wi-Fi/Bluetooth chipset revision or PCI/USB IDs, and no documented Linux hardware test tied to an India revision with distro, kernel, and test date was found.",
+      "candidate_url": "https://www.tp-link.com/in/home-networking/pci-adapter/archer-tx3000e/"
+    },
+    {
+      "subject_id": "intel-ethernet-controller-i226-v",
+      "reason": "Kernel Bugzilla 218499 reports that the Intel I226-V prevents deep CPU C-states and causes system hangs when power management is enabled on Ubuntu Server 24.04 LTS (2024-05-29) and Ubuntu 24.04.1 LTS (2024-09-01), but those comments omit the exact running kernel version and PCI device ID.",
+      "candidate_url": "https://bugzilla.kernel.org/show_bug.cgi?id=218499"
+    },
+    {
+      "subject_id": "realtek-rtl8125-2-5gbe",
+      "reason": "Kernel Bugzilla 209839 and Red Hat Bugzilla 2350436 reference RTL8125 on Debian/Ubuntu and Fedora 41 (kernel 6.13.5-200.fc41.x86_64), but retrieved snippets did not contain complete feature outcomes and test dates specifically attributable to the RTL8125 controller.",
+      "candidate_url": "https://bugzilla.kernel.org/show_bug.cgi?id=209839"
+    },
+    {
+      "subject_id": "amd-radeon-rx-7800-xt",
+      "reason": "Red Hat Bugzilla 2350883 verifies PCI ID 1002:747e, but retrieved snippets did not include a complete distribution release, running kernel, test date, and GPU feature outcome isolating the RX 7800 XT.",
+      "candidate_url": "https://bugzilla.redhat.com/show_bug.cgi?id=2350883"
+    },
+    {
+      "subject_id": "intel-arc-a750-graphics",
+      "reason": "Official Intel spec confirms PCI Device ID 0x56A1, but no documented Linux hardware test tying 8086:56a1 to a specific distribution release, running kernel, test date, and feature outcome was retrieved.",
+      "candidate_url": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html"
+    },
+    {
+      "subject_id": "intel-arc-b580-graphics",
+      "reason": "Red Hat Bugzilla 2455037 reports that ksystemstats fails to display Intel Arc B580 GPU usage sensors on Fedora 43 with the xe kernel driver, but the retrieved snippet omitted the exact running kernel version and explicit test date.",
+      "candidate_url": "https://bugzilla.redhat.com/show_bug.cgi?id=2455037"
+    },
+    {
+      "subject_id": null,
+      "reason": "Verification relied on live web search snippets rather than interactive full-page browser loading; any details not explicitly present in retrieved source snippets (such as full certification test matrices, hidden SKUs, or unexcerpted bug comments) were omitted rather than inferred.",
+      "candidate_url": null
+    }
+  ]
+}

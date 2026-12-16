@@ -1,0 +1,21 @@
+{
+    auto_https off
+    admin off
+}
+:80 {
+    # No direct media server: evidence is served by authorized Django views.
+    @media path /media /media/*
+    handle @media {
+        respond 404
+    }
+    @backend path /api/* /accounts/* /admin/* /_allauth/* /health/* /static/* /attachments/*
+    handle @backend {
+        request_body {
+            max_size 6MB
+        }
+        reverse_proxy backend:8000
+    }
+    handle {
+        reverse_proxy frontend:3000
+    }
+}

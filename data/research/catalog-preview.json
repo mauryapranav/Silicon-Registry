@@ -1,0 +1,485 @@
+{
+  "source_sha256": "40ab13e4476c8109a65f11c08a0711354e1fbbd50b397732ed99b56b6f3d756d",
+  "mode": "preview",
+  "catalog_matches": [
+    {
+      "subject_id": "hp-elitebook-8-g1i-14-dm6m8pt-acj",
+      "kind": "computer_variant",
+      "label": "HP EliteBook 8 G1i 14 inch Notebook AI PC (DM6M8PT#ACJ)",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "hp-elitebook-8-g1a-14-dk7q9pt-acj",
+      "kind": "computer_variant",
+      "label": "HP EliteBook 8 G1a 14 inch Notebook Next Gen AI PC (DK7Q9PT#ACJ)",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "hp-elitebook-6-g1i-14-dk7r7pt-acj",
+      "kind": "computer_variant",
+      "label": "HP EliteBook 6 G1i 14 inch Notebook AI PC (DK7R7PT#ACJ)",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-wifi-6e-ax210",
+      "kind": "component",
+      "label": "Intel Wi-Fi 6E AX210 (Gig+)",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-wifi-6-ax200",
+      "kind": "component",
+      "label": "Intel Wi-Fi 6 AX200 (Gig+)",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-wifi-7-be200",
+      "kind": "component",
+      "label": "Intel Wi-Fi 7 BE200",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "tp-link-archer-tx3000e-india",
+      "kind": "component",
+      "label": "TP-Link Archer TX3000E",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "tp-link-ub500-rtl8761bu-india",
+      "kind": "component",
+      "label": "TP-Link UB500 Bluetooth Nano USB Adapter",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-ethernet-controller-i226-v",
+      "kind": "component",
+      "label": "Intel Ethernet Controller I226-V",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "realtek-rtl8125-2-5gbe",
+      "kind": "component",
+      "label": "Realtek RTL8125 2.5GbE Ethernet Controller",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "amd-radeon-rx-7800-xt",
+      "kind": "component",
+      "label": "AMD Radeon RX 7800 XT",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-arc-a750-graphics",
+      "kind": "component",
+      "label": "Intel Arc A750 Graphics",
+      "catalog_id": null
+    },
+    {
+      "subject_id": "intel-arc-b580-graphics",
+      "kind": "component",
+      "label": "Intel Arc B580 Graphics",
+      "catalog_id": null
+    },
+    {
+      "kind": "distribution",
+      "label": "Debian 13 (trixie)",
+      "catalog_id": null
+    },
+    {
+      "kind": "distribution",
+      "label": "Debian 12 (bookworm)",
+      "catalog_id": null
+    },
+    {
+      "kind": "distribution",
+      "label": "Ubuntu 24.04 LTS",
+      "catalog_id": null
+    },
+    {
+      "kind": "distribution",
+      "label": "Ubuntu 26.04 LTS",
+      "catalog_id": null
+    }
+  ],
+  "research": {
+    "catalog": [
+      {
+        "id": "hp-elitebook-8-g1i-14-dm6m8pt-acj",
+        "kind": "computer_variant",
+        "manufacturer": "HP",
+        "model": "EliteBook 8 G1i 14 inch Notebook AI PC",
+        "sku": "DM6M8PT#ACJ",
+        "component_category": null,
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.hp.com/in-en/shop/products/laptops/hp-elitebook-8-g1i-14-inch-notebook-ai-pc-dm6m8pt-acj",
+            "title": "HP EliteBook 8 G1i 14 inch Notebook AI PC",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity",
+              "SKU"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hp-elitebook-8-g1a-14-dk7q9pt-acj",
+        "kind": "computer_variant",
+        "manufacturer": "HP",
+        "model": "EliteBook 8 G1a 14 inch Notebook Next Gen AI PC",
+        "sku": "DK7Q9PT#ACJ",
+        "component_category": null,
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.hp.com/in-en/shop/products/laptops/hp-elitebook-8-g1a-14-inch-notebook-next-gen-ai-pc-dk7q9pt-acj",
+            "title": "EliteBook 8 G1a 14 inch Notebook Next Gen AI PC",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity",
+              "SKU"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hp-elitebook-6-g1i-14-dk7r7pt-acj",
+        "kind": "computer_variant",
+        "manufacturer": "HP",
+        "model": "EliteBook 6 G1i 14 inch Notebook AI PC",
+        "sku": "DK7R7PT#ACJ",
+        "component_category": null,
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.hp.com/in-en/shop/products/laptops/hp-elitebook-6-g1i-14-inch-notebook-ai-pc-dk7r7pt-acj",
+            "title": "EliteBook 6 G1i 14 inch Notebook AI PC",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity",
+              "SKU"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-wifi-6e-ax210",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Wi-Fi 6E AX210 (Gig+)",
+        "sku": null,
+        "component_category": "WIFI",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/204836/intel-wifi-6e-ax210-gig/specifications.html",
+            "title": "Intel\u00ae Wi-Fi 6E AX210 (Gig+) - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-wifi-6-ax200",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Wi-Fi 6 AX200 (Gig+)",
+        "sku": null,
+        "component_category": "WIFI",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/189347/intel-wifi-6-ax200-gig/specifications.html",
+            "title": "Intel\u00ae Wi-Fi 6 AX200 (Gig+) - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-wifi-7-be200",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Wi-Fi 7 BE200",
+        "sku": null,
+        "component_category": "WIFI",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/230078/intel-wifi-7-be200/specifications.html",
+            "title": "Intel\u00ae Wi-Fi 7 BE200 - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tp-link-archer-tx3000e-india",
+        "kind": "component",
+        "manufacturer": "TP-Link",
+        "model": "Archer TX3000E",
+        "sku": "Archer TX3000E",
+        "component_category": "WIFI",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.tp-link.com/in/home-networking/pci-adapter/archer-tx3000e/",
+            "title": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tp-link-ub500-rtl8761bu-india",
+        "kind": "component",
+        "manufacturer": "TP-Link",
+        "model": "UB500 Bluetooth Nano USB Adapter",
+        "sku": "UB500",
+        "component_category": "BLUETOOTH",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.tp-link.com/in/home-networking/adapter/ub500/",
+            "title": "UB500 | Bluetooth 5.3 Nano USB Adapter | TP-Link India",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-ethernet-controller-i226-v",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Ethernet Controller I226-V",
+        "sku": null,
+        "component_category": "ETHERNET",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/210599/intel-ethernet-controller-i226v/specifications.html",
+            "title": "Intel\u00ae Ethernet Controller I226-V - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "realtek-rtl8125-2-5gbe",
+        "kind": "component",
+        "manufacturer": "Realtek",
+        "model": "RTL8125 2.5GbE Ethernet Controller",
+        "sku": "RTL8125",
+        "component_category": "ETHERNET",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.realtek.com/Download/List?cate_id=584NetworkInterfaceControllers",
+            "title": "RTL8125 2.5GbE Ethernet Controller",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "amd-radeon-rx-7800-xt",
+        "kind": "component",
+        "manufacturer": "AMD",
+        "model": "Radeon RX 7800 XT",
+        "sku": null,
+        "component_category": "GPU",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+            "title": "Radeon\u2122 RX 7800 XT - AMD",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-arc-a750-graphics",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Arc A750 Graphics",
+        "sku": "A750",
+        "component_category": "GPU",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html",
+            "title": "Intel\u00ae Arc\u2122 A750 Graphics - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "intel-arc-b580-graphics",
+        "kind": "component",
+        "manufacturer": "Intel",
+        "model": "Arc B580 Graphics",
+        "sku": "B580",
+        "component_category": "GPU",
+        "hardware_ids": [],
+        "specs": {},
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+            "title": "Intel\u00ae Arc\u2122 B580 Graphics - Product Specifications",
+            "accessed_on": "2026-11-23",
+            "kind": "vendor_spec",
+            "supports": [
+              "catalog product identity"
+            ]
+          }
+        ]
+      }
+    ],
+    "distributions": [
+      {
+        "name": "Debian",
+        "release": "13 (trixie)",
+        "source": {
+          "url": "https://www.debian.org/releases/trixie/",
+          "title": "Debian \u201ctrixie\u201d Release Information",
+          "accessed_on": "2026-11-23"
+        }
+      },
+      {
+        "name": "Debian",
+        "release": "12 (bookworm)",
+        "source": {
+          "url": "https://www.debian.org/releases/bookworm/",
+          "title": "Debian \u201cbookworm\u201d Release Information",
+          "accessed_on": "2026-11-23"
+        }
+      },
+      {
+        "name": "Ubuntu",
+        "release": "24.04 LTS",
+        "source": {
+          "url": "https://ubuntu.com/about/release-cycle",
+          "title": "Ubuntu release cycle",
+          "accessed_on": "2026-11-23"
+        }
+      },
+      {
+        "name": "Ubuntu",
+        "release": "26.04 LTS",
+        "source": {
+          "url": "https://ubuntu.com/about/release-cycle",
+          "title": "Ubuntu release cycle",
+          "accessed_on": "2026-11-23"
+        }
+      }
+    ],
+    "observations": [],
+    "gaps": [
+      {
+        "subject_id": "lenovo-thinkpad-t14-gen-6-amd-ryzen-ai-7-pro-350",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_T14_Gen_6_AMD"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-t14-gen-6-intel-u7-255u-india",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadt/thinkpad-t14-gen-6-14-inch-intel/len101t0126"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-t14-gen-5-intel-21ml00fqms",
+        "reason": "Exact orderable SKU and configuration need confirmation.",
+        "candidate_url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_T14_Gen_5_Intel"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-t14s-gen-3-amd-r7-6850u-qualcomm-wifi",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14s_Gen_3_AMD/ThinkPad_T14s_Gen_3_AMD_Spec.PDF"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-x1-carbon-gen-11-21hmcto1wwde2",
+        "reason": "PSREF URL names 21HM0067GE; claimed SKU is 21HMCTO1WWDE2.",
+        "candidate_url": "https://psref.lenovo.com/Detail/ThinkPad_X1_Carbon_Gen_11?M=21HM0067GE"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-x1-carbon-gen-14-aura-intel-india",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159"
+      },
+      {
+        "subject_id": "lenovo-thinkpad-e14-gen-7-intel-u5-226v-india",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpade/thinkpad-e14-gen-7-14-inch-intel-laptop/len101t0143"
+      },
+      {
+        "subject_id": "hp-probook-4-g1i-14-dk7r9pt-acj",
+        "reason": "Exact orderable SKU and configuration need confirmation.",
+        "candidate_url": "https://www.hp.com/in-en/shop/products/laptops/hp-probook-4-g1i-14-inch-notebook-ai-pc-dk7r9pt-acj"
+      },
+      {
+        "subject_id": "dell-pro-7-13-amd-p713265-india",
+        "reason": "Dell describes P713265 as a base model with multiple configurations.",
+        "candidate_url": "https://www.dell.com/en-in/shop/dell-laptops/spd/DellPro713P713265"
+      },
+      {
+        "subject_id": "asus-expertbook-p5-g1-16-p5606cca-india",
+        "reason": "Exact orderable SKU and configuration need confirmation.",
+        "candidate_url": "https://www.asus.com/in/laptops/for-work/expertbook/asus-expertbook-p5-g1-16-intel/techspec/"
+      },
+      {
+        "subject_id": "acer-swift-air-14-sfa14-i31-india",
+        "reason": "Exact orderable SKU and configuration need confirmation.",
+        "candidate_url": "https://www.acer.com/in-en/laptops/swift/swift-air-14-sfa14-i31"
+      },
+      {
+        "subject_id": "framework-laptop-13-amd-ryzen-ai-300",
+        "reason": "Exact SKU absent.",
+        "candidate_url": "https://frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series"
+      }
+    ]
+  }
+}
