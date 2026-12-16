@@ -1,8 +1,12 @@
-# Silicon Registry
+# Silicon Registry | Linux hardware compatibility
 
-Community evidence for Linux compatibility on laptops, desktops and individual components. Reports describe an observed hardware configuration, Linux release, kernel and feature outcomes.
+Will Wi-Fi, suspend and battery reporting work on a particular laptop? Silicon Registry lets you compare hardware reports by Linux distribution and inspect the evidence behind each result.
 
-The public application is in [frontend](frontend/) (Next.js 16.4.6, React 19.3.1, Node 24). [backend](backend/) holds the Django 6.0.3 and DRF 3.17.0 application, database migrations and internal admin. The backend owns sessions, data and publication. The frontend reads the API and submits authenticated changes through the same origin.
+**Try the comparison.** Select Ubuntu 24.04, open the Firline battery reports, then switch to Fedora 43. The demo keeps conflicting observations visible and distinguishes missing evidence from a failed test.
+
+[![Side-by-side hardware comparison with battery evidence](docs/screenshots/comparison.png)](docs/screenshots/comparison.png)
+
+The [React and Next.js interface](frontend/) reads from a [Django REST API](backend/). PostgreSQL stores hardware records, reported configurations and review decisions. Moderators review submissions before publication.
 
 ## Try the populated demo
 
