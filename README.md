@@ -1,12 +1,44 @@
-# Silicon Registry | Linux hardware compatibility
+# Silicon Registry
 
-Will Wi-Fi, suspend and battery reporting work on a particular laptop? Silicon Registry lets you compare hardware reports by Linux distribution and inspect the evidence behind each result.
+**Will Wi-Fi still work after suspend?** A laptop can boot Linux perfectly and still leave you reconnecting to the network every time you open the lid.
 
-**Try the comparison.** Select Ubuntu 24.04, open the Firline battery reports, then switch to Fedora 43. The demo keeps conflicting observations visible and distinguishes missing evidence from a failed test.
+Silicon Registry lets you compare Linux hardware reports by device and distribution. Check the features you rely on, see which configuration someone tested, and read both accounts when people disagree.
 
-[![Side-by-side hardware comparison with battery evidence](docs/screenshots/comparison.png)](docs/screenshots/comparison.png)
+[Try the demo](#try-the-populated-demo) · [What to test](#what-to-test) · [Project roadmap](docs/product-launch.md)
 
-The [React and Next.js interface](frontend/) reads from a [Django REST API](backend/). PostgreSQL stores hardware records, reported configurations and review decisions. Moderators review submissions before publication.
+[![Ubuntu laptop comparison with conflicting battery reports expanded](docs/screenshots/comparison.png)](docs/screenshots/comparison.png)
+
+## Read a comparison in 30 seconds
+
+1. Choose **Ubuntu 24.04** and find the Firline Fieldbook 14.
+2. Open **Evidence** on the battery result. Two reports disagree. Inspect each configuration before deciding which applies to you.
+3. Switch to **Fedora 43**. Notice how the report count changes. A blank result means there is no evidence for that selection. A failure means somebody tested the feature and saw it fail.
+
+The local demo uses **three fictional laptops and seven synthetic reports**. Use it to explore the interface. It cannot tell you which laptop to buy.
+
+## What to test
+
+The most useful first contribution is a repeatable test on hardware you own. Start with one laptop variant or one Wi-Fi adapter. A second test of a disputed result is especially valuable.
+
+| Include | Example report (illustrative) |
+| --- | --- |
+| Device | Exact laptop model and Wi-Fi chipset |
+| Environment | Distribution, release, running kernel, driver and test date |
+| Steps | Connect to Wi-Fi, close the lid, wait one minute, then resume |
+| Observation | Wi-Fi reconnected on two of three attempts |
+| Workaround | Toggling Wi-Fi restored the connection on the third attempt |
+
+Use the [issue tracker](https://github.com/mauryapranav/Silicon-Registry/issues) to share a short test case or flag a discrepancy. Search for the model first. Omit serial numbers, MAC addresses, network names, usernames and raw system logs. An issue is a lead for review, not a published compatibility result.
+
+## Next up: did a kernel update break it?
+
+The proposed pilot starts with **laptops and Wi-Fi adapters**. Repeat the same test on the same hardware before and after a kernel change. Record both outcomes and any other changes. A difference is a reason to investigate, not proof of the cause.
+
+- **Find a test to run.** List missing tests and conflicting reports by hardware variant.
+- **Check a fix.** Ask a second owner to reproduce a workaround and record the versions where it helped.
+- **Show coverage.** Count reviewed hands-on reports separately from catalog entries and demo data.
+
+These are planned improvements. The current rebuild already supports side-by-side comparisons, report review and configuration-specific results.
 
 ## Try the populated demo
 
@@ -20,19 +52,20 @@ docker compose -f infra/compose.yaml -f infra/compose.demo.yaml run --rm backend
 docker compose -f infra/compose.yaml -f infra/compose.demo.yaml up --wait -d
 ```
 
-Open the [demo catalog](http://127.0.0.1:8081/) or go straight to the [Ubuntu comparison](http://127.0.0.1:8081/compare?showcase=1&distribution=Ubuntu+24.04). On subsequent runs, use the final command to start the existing demo. This stack binds to localhost and has its own database. It contains three fictional laptops and seven synthetic reports for Ubuntu 24.04 and Fedora 43.
-
-Open **Evidence** on the Firline battery result to see two reports that disagree. Switch to Fedora 43 to see how the selected release changes the results and report counts. The tables distinguish a failed test, a feature marked untested, absent hardware, and a result with no evidence.
+Open the [demo catalog](http://127.0.0.1:8081/) or go straight to the [Ubuntu comparison](http://127.0.0.1:8081/compare?showcase=1&distribution=Ubuntu+24.04). On subsequent runs, use the final command to start the existing demo. This stack binds to localhost and has its own database.
 
 Press **Ctrl K** or **Command K** anywhere to search the catalog. The desktop layout adapts the [original Hyprland-inspired draft](https://github.com/mauryapranav/hyperland-style-showcase).
 
+<details><summary>See the catalog and device card</summary>
+
 ![Hardware catalog with terminal search and distribution counts](docs/screenshots/catalog.png)
 
-![Ubuntu compatibility comparison with highlighted differences and expanded battery evidence](docs/screenshots/comparison.png)
 
 ![Firline Fieldbook 14 Linux compatibility card](docs/screenshots/compatibility.png)
 
-## Run locally
+</details>
+
+## Run locally with an empty catalog
 
 With Docker Compose available, from the repository root:
 
@@ -91,3 +124,7 @@ Compatibility scores use published observations. The score combines 100 for work
 Contributor profiles and rankings show net reputation from approved rewards and penalties. A revised or retracted report keeps its historical reputation event. Groups are public discussions after moderator approval. Contributors propose a group against a component and Linux release from the catalog, then join an approved thread to post. Resolved threads are read-only.
 
 [Copy the GLM data collection prompt](docs/data-seeding-prompt.md). Its output is a sourced research file for human review before seeding.
+
+## Licensing
+
+This repository has no declared project license yet. Code and hardware data licensing remain open decisions.
